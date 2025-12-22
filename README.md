@@ -112,5 +112,3 @@
 </p>
 
 ---
-
-⭐ *“Security is a mindset, not just a skill.”*
